@@ -11,10 +11,10 @@
     "dev": "medusa develop"
   },
   "dependencies": {
-    "@medusajs/admin-sdk": "2.22.6",
-    "@medusajs/cli": "2.22.6",
-    "@medusajs/framework": "2.22.6",
-    "@medusajs/medusa": "2.22.6",
+    "@medusajs/admin-sdk": "2.23.0",
+    "@medusajs/cli": "2.23.0",
+    "@medusajs/framework": "2.23.0",
+    "@medusajs/medusa": "2.23.0",
     "@sumup/sdk": "^0.2.3"
   },
   "devDependencies": {
