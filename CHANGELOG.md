@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.1.2](https://github.com/sumup/sumup-plugin-medusa/compare/v0.1.1...v0.1.2) (2026-12-05)
+
+
+### Chores
+
+* bump @sumup/sdk from 0.2.3 to 0.2.5 ([#115](https://github.com/sumup/sumup-plugin-medusa/issues/115)) ([e83530e](https://github.com/sumup/sumup-plugin-medusa/commit/e83530e554b4d863ea700e4de94d18c307bcff46))
+* bump @sumup/sdk from 0.2.3 to 0.2.5 in /examples/docker/medusa ([#118](https://github.com/sumup/sumup-plugin-medusa/issues/118)) ([0d8060a](https://github.com/sumup/sumup-plugin-medusa/commit/0d8060a8bb0dcd937d38c45692a9bcfbdfb1a2a3))
+* bump @types/node from 26.6.6 to 26.6.10 in the types group ([#121](https://github.com/sumup/sumup-plugin-medusa/issues/121)) ([b9f3dac](https://github.com/sumup/sumup-plugin-medusa/commit/b9f3dac4eba1ec67fa3b342406ec4da63b7fe589))
+* bump minimatch from 11.0.5 to 11.0.10 ([#120](https://github.com/sumup/sumup-plugin-medusa/issues/120)) ([9f323a4](https://github.com/sumup/sumup-plugin-medusa/commit/9f323a48ad783a88ffbe3d805d8d1c446e92708a))
+* bump minimatch from 11.0.5 to 11.0.10 in /examples/docker/medusa ([#119](https://github.com/sumup/sumup-plugin-medusa/issues/119)) ([5eb97fa](https://github.com/sumup/sumup-plugin-medusa/commit/5eb97fa261572de1c397dcc379519be3b9243059))
+* bump the medusa group with 3 updates ([#113](https://github.com/sumup/sumup-plugin-medusa/issues/113)) ([f8a1130](https://github.com/sumup/sumup-plugin-medusa/commit/f8a1130e4d92f62adaaf666f237f9dfd47a6e375))
+* bump the medusa-example group in /examples/docker/medusa with 4 updates ([#116](https://github.com/sumup/sumup-plugin-medusa/issues/116)) ([f6df7c2](https://github.com/sumup/sumup-plugin-medusa/commit/f6df7c2367d6413986a13499ef135053154c40df))
+* bump the tooling group with 2 updates ([#114](https://github.com/sumup/sumup-plugin-medusa/issues/114)) ([4be3f30](https://github.com/sumup/sumup-plugin-medusa/commit/4be3f30a3cc531f4c1b2f022ba130b852bc6231f))
+* bump vite from 8.3.7 to 8.3.8 in /examples/docker/medusa in the example-tooling group ([#117](https://github.com/sumup/sumup-plugin-medusa/issues/117)) ([06e8fd8](https://github.com/sumup/sumup-plugin-medusa/commit/06e8fd87c33723ad3cc456036c768c1c6b8161fd))
+* fix publishing ([0e9c595](https://github.com/sumup/sumup-plugin-medusa/commit/0e9c5952175a155005946781156abed4a6cf48f2))
+
 ## [0.1.1](https://github.com/sumup/sumup-plugin-medusa/compare/v0.1.0...v0.1.1) (2026-11-10)
 
 
