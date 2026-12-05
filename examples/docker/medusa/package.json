@@ -15,7 +15,7 @@
     "@medusajs/cli": "2.22.6",
     "@medusajs/framework": "2.22.6",
     "@medusajs/medusa": "2.22.6",
-    "@sumup/sdk": "^0.2.3"
+    "@sumup/sdk": "^0.2.5"
   },
   "devDependencies": {
     "@swc/core": "^1.16.22",
