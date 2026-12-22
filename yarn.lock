@@ -3665,9 +3665,9 @@
   integrity sha512-e7Mew686owMaPJVNNLs55PUvgz371nKgwsc4vxE49zsODpJEnxgxRo2y/OKrqueavXgZNMDVj3DdHFlaSAeU8g==
 
 "@sumup/sdk@^0.2.3":
-  version "0.2.5"
-  resolved "https://registry.yarnpkg.com/@sumup/sdk/-/sdk-0.2.5.tgz#111b746ce0332d9e01b8c5362a9c15ff848dbdf1"
-  integrity sha512-gtM/662x/VQ+JIV3niv9duSWZLeL4CYMGptNJX2XkeJhWbeF4ASRTgZCU5EK36T0BePwO5sxsPvTPPg83oc4QA==
+  version "0.2.6"
+  resolved "https://registry.yarnpkg.com/@sumup/sdk/-/sdk-0.2.6.tgz#c99e6c09cde36f705acf4758b5352c63fdbb0032"
+  integrity sha512-0nEtVPlrgIt8t30B61kUP3qyo0mGGYWXxhRCILbo+tQP37iEhVmzXQxRaBhYWnGBDSVW4RA3FssF2cZqY/GHzQ==
 
 "@swc/core-darwin-arm64@1.16.22":
   version "1.16.22"
