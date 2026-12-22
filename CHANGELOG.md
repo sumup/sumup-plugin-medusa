@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.3](https://github.com/sumup/sumup-plugin-medusa/compare/v0.1.2...v0.1.3) (2026-12-22)
+
+
+### Chores
+
+* bump @sumup/sdk from 0.2.5 to 0.2.6 ([#128](https://github.com/sumup/sumup-plugin-medusa/issues/128)) ([887c6fd](https://github.com/sumup/sumup-plugin-medusa/commit/887c6fdbbc8add63a307cafa95c6aeffec88ab73))
+* bump @swc/core from 1.16.22 to 1.16.30 ([#129](https://github.com/sumup/sumup-plugin-medusa/issues/129)) ([2b8b668](https://github.com/sumup/sumup-plugin-medusa/commit/2b8b6685053c366abe39e4fa36f577b02056caea))
+* bump @types/node from 26.6.10 to 26.6.11 in the types group ([#126](https://github.com/sumup/sumup-plugin-medusa/issues/126)) ([a6c0ee5](https://github.com/sumup/sumup-plugin-medusa/commit/a6c0ee5058bd5ad370947616ce4898f39d58360e))
+* bump the github-actions group across 1 directory with 2 updates ([#127](https://github.com/sumup/sumup-plugin-medusa/issues/127)) ([f62b592](https://github.com/sumup/sumup-plugin-medusa/commit/f62b592027ec718694be778e77dceb40e38e0cef))
+* bump the medusa group with 3 updates ([#124](https://github.com/sumup/sumup-plugin-medusa/issues/124)) ([9fa1880](https://github.com/sumup/sumup-plugin-medusa/commit/9fa18808d0fe5ceb9a8e6eeed6811e751a73c8a6))
+* bump the tooling group with 2 updates ([#125](https://github.com/sumup/sumup-plugin-medusa/issues/125)) ([e78cd1e](https://github.com/sumup/sumup-plugin-medusa/commit/e78cd1e79230a23602c3d48f69a2e6b3aee56f9e))
+
 ## [0.1.2](https://github.com/sumup/sumup-plugin-medusa/compare/v0.1.1...v0.1.2) (2026-12-05)
 
 
